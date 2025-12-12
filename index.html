@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rushabh Borkar | Portfolio</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111111;
+      --card: #f5f5f5;
+      --accent: #007bff;
+    }
+
+    body.dark-mode {
+      --bg: #000000;
+      --text: #ffffff;
+      --card: #111111;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      transition: 0.3s;
+    }
+
+    header {
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .toggle {
+      padding: 10px 18px;
+      cursor: pointer;
+      background: var(--card);
+      border-radius: 30px;
+      border: 1px solid #444;
+      font-size: 14px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 38px;
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      margin-top: 40px;
+      font-size: 24px;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 5px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 18px;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+
+      /* Smooth fade-in animation */
+    .fade {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeIn 0.8s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Card hover animation */
+    .card:hover {
+      transform: translateY(-5px);
+      transition: 0.3s ease;
+      box-shadow: 0 10px 18px rgba(0,0,0,0.15);
+    }
+
+    /* Smooth theme toggle animation */
+    body, .card {
+      transition: background 0.4s ease, color 0.4s ease, transform 0.3s ease;
+    }
+    /* Smooth fade-in animation */
+    .fade {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeIn 0.9s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Card hover animation */
+    .card {
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.18);
+    }
+
+    /* Navbar hover underline animation */
+    nav a {
+      position: relative;
+    }
+    nav a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 0%;
+      height: 2px;
+      background: var(--text);
+      transition: width 0.3s ease;
+    }
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* Dark mode toggle animation */
+    .toggle {
+      transition: transform 0.3s ease;
+    }
+    .toggle:active {
+      transform: rotate(180deg) scale(1.2);
+    }
+
+    /* Smooth scroll behavior */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Reveal on scroll */
+    .hidden {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.9s ease, transform 0.9s ease;
+    }
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Floating subtle animation */
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+      100% { transform: translateY(0); }
+    }
+    .card:hover {
+      animation: float 1.8s ease-in-out infinite;
+    }
+
+    /* Header slide-down animation */
+    header {
+      animation: slideDown 0.7s ease;
+    }
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+</style>
+</head>
+<body>
+  <header>
+    <nav style="display:flex; gap:20px; align-items:center;">
+      <div style="font-weight:bold; font-size:18px;">Rushabh Borkar</div>
+      <a href="#skills" style="text-decoration:none; color:var(--text);">Skills</a>
+      <a href="#projects" style="text-decoration:none; color:var(--text);">Projects</a>
+      <a href="#education" style="text-decoration:none; color:var(--text);">Education</a>
+      <a href="#achievements" style="text-decoration:none; color:var(--text);">Achievements</a>
+      <a href="#strengths" style="text-decoration:none; color:var(--text);">Strengths</a>
+      <a href="#interests" style="text-decoration:none; color:var(--text);">Interests</a>
+    </nav>
+    <button class="toggle" onclick="toggleDark()" style="background:none;border:none;font-size:24px;cursor:pointer;">☀️</button>
+  </header>
+
+  <div class="container fade">
+    <h1>Professional Summary</h1>
+    <p>Backend-focused full-stack developer skilled in Java, HTML, CSS, JavaScript, Firebase and modern backend workflows. Experienced in building scalable applications, creating user‑centric products, and integrating systems with clean, maintainable architecture. Strong problem‑solving abilities with hands‑on project experience including e‑learning systems, recommendation engines, AI‑driven emotion detection, and quantum computing experiments.</p>
+
+    <h2 id="skills">Skills</h2>
+    <div class="card">
+      <ul>
+        <li>Java, JavaScript, Python, Qiskit</li>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Firebase, REST APIs</li>
+        <li>Git, GitHub, Google Colab, VS Code</li>
+        <li>Recommendation Systems, Quantum Computing Basics, Blockchain Concepts</li>
+      </ul>
+    </div>
+
+    <h2 id="projects">Projects</h2>
+    <div class="card">
+      <strong>E-Learning Website with Recommendation System</strong>
+      <ul>
+        <li>Developed a complete e-learning web application using HTML, CSS, JS, and Firebase.</li>
+        <li>Built a recommendation engine to personalize course suggestions.</li>
+        <li>Showcased at Advantage Vidarbha event.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <strong>Emotion Detection Using Facial Recognition</strong>
+      <ul>
+        <li>Real-time emotion detection using webcam.</li>
+        <li>Integrated ML-based emotion analysis.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <strong>Quantum Computing Projects</strong>
+      <ul>
+        <li>QAOA experiments, toric code parity matrices, Gross code constructions.</li>
+        <li>Developed algorithms using IBM Quantum Lab.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <strong>Real-time Chatting App</strong>
+      <ul>
+        <li>WhatsApp-like chat app built in Java.</li>
+        <li>No mobile number required for login.</li>
+        <li>Used Firebase as backend.</li>
+      </ul>
+    </div>
+
+    <h2 id="education">Education</h2>
+    <div class="card">
+      <p><strong>B.E. — Computer Engineering</strong></p>
+      <ul>
+        <li>Final Year Project: E-learning Recommendation System</li>
+        <li>Coursework: Data Warehousing, Algorithms, Software Engineering</li>
+      </ul>
+    </div>
+
+    <h2 id="achievements">Achievements</h2>
+    <div class="card">
+      <ul>
+        <li>Programming & data management certifications</li>
+        <li>Demonstrated innovative projects at public tech showcase events</li>
+        <li>Built quantum computing assignments from real research papers</li>
+      </ul>
+    </div>
+
+    <h2 id="strengths">Strengths</h2>
+    <div class="card">
+      <ul>
+        <li>Strong analytical problem-solving</li>
+        <li>Quick learner</li>
+        <li>Great communication/teamwork</li>
+        <li>Product-focused engineering</li>
+      </ul>
+    </div>
+
+    <h2 id="interests">Interests</h2>
+    <div class="card">
+      <ul>
+        <li>Quantum Computing</li>
+        <li>Blockchain</li>
+        <li>Software Architecture</li>
+        <li>AI / ML</li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    function toggleDark() {
+      document.body.classList.toggle('dark-mode');
+      const btn = document.querySelector('.toggle');
+      if (document.body.classList.contains('dark-mode')) {
+        btn.textContent = '🌙';
+      } else {
+        btn.textContent = '☀️';
+      }
+    }
+  </script>
+  <footer style="margin-top:60px; padding:20px; text-align:center; background:var(--card); color:var(--text);">
+    <div style="display:flex; justify-content:center; gap:25px; align-items:center; margin-bottom:10px;">
+      <a href="https://github.com/rush2003" target="_blank" style="display:flex;align-items:center;">
+        <svg width="26" height="26" fill="var(--text)" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.43 7.86 10.96.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.39-3.87-1.39-.53-1.35-1.31-1.71-1.31-1.71-1.07-.74.08-.73.08-.73 1.18.08 1.8 1.21 1.8 1.21 1.05 1.79 2.75 1.27 3.42.97.11-.76.41-1.27.74-1.56-2.55-.29-5.23-1.28-5.23-5.72 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.52.11-3.17 0 0 .97-.31 3.18 1.2a11.08 11.08 0 0 1 5.8 0c2.2-1.51 3.17-1.2 3.17-1.2.63 1.65.23 2.87.11 3.17.75.82 1.2 1.86 1.2 3.13 0 4.45-2.69 5.43-5.25 5.71.42.36.8 1.09.8 2.22v3.29c0 .31.21.68.8.56A10.99 10.99 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/rushabh-borkar-42819b259/" target="_blank" style="display:flex;align-items:center;">
+        <svg width="26" height="26" fill="var(--text)" viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V24h-4V8zm7.5 0h3.8v2.16h.05c.53-1 1.82-2.16 3.75-2.16 4 0 4.75 2.63 4.75 6.05V24h-4v-8.25c0-1.97-.04-4.5-2.75-4.5-2.75 0-3.17 2.14-3.17 4.36V24h-4V8z"/></svg>
+      </a>
+      <a href="mailto:rushabhborkar19@gmail.com" style="display:flex;align-items:center;">
+        <svg width="26" height="26" fill="var(--text)" viewBox="0 0 24 24"><path d="M12 13.5 1.5 6h21L12 13.5zm0 2.25L1.5 8.25V18h21V8.25L12 15.75z"/></svg>
+      </a>
+    </div>
+    <p>Rushabh Robin Borkar</p>
+  </footer>
+  <script>
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('reveal');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.card, section').forEach(el => {
+      el.classList.add('hidden');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
